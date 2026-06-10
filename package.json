@@ -1,0 +1,30 @@
+{
+  "name": "solar-system-3d",
+  "description": "Interactive 3D solar system — real orbital mechanics, planet facts, and the Sun's helical journey through the galaxy",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "license": "MIT",
+  "author": "Arif Dewi",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/arifdewiuae/sun.git"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "devDependencies": {
+    "@types/three": "^0.184.1",
+    "typescript": "~6.0.2",
+    "vite": "^8.0.12",
+    "vitest": "^4.1.8"
+  },
+  "dependencies": {
+    "three": "^0.184.0"
+  }
+}
