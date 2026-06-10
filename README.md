@@ -2,6 +2,8 @@
 
 [![CI](https://github.com/arifdewiuae/sun/actions/workflows/ci.yml/badge.svg)](https://github.com/arifdewiuae/sun/actions/workflows/ci.yml)
 
+**Live demo → [sun-seven-ashen.vercel.app](https://sun-seven-ashen.vercel.app/)**
+
 An interactive 3D model of the solar system in the browser: real orbital mechanics, planet facts, and the Sun's helical journey through the Milky Way.
 
 Built with [Three.js](https://threejs.org/) + [Vite](https://vite.dev/) in TypeScript. **Fully self-contained** — every texture is generated procedurally on a `<canvas>` at startup, so there are no asset downloads and it works offline.
